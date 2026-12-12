@@ -8,7 +8,7 @@
 
 ## About Me
 
-I'm **Randy Bordeaux** — **Leadership Coach for Engineers** · **Maxwell Certified Coach, Speaker & Trainer** · **Azure Cloud Architect** · **Microsoft Certified Trainer** · U.S. Navy veteran · Dallas–Fort Worth.
+I'm **Randy Bordeaux** — **Leadership Coach for Engineers** · **Maxwell Certified Coach, Speaker & Trainer** · **Azure Cloud Architect** · **Microsoft Certified Trainer Alumni** · U.S. Navy veteran · Dallas–Fort Worth.
 
 I build cloud platforms that hold up under pressure — and I coach technical people to lead with the same discipline. Twenty-plus years in IT, from help desk escalation and MSP team leadership to enterprise Azure architecture in regulated environments.
 
@@ -58,7 +58,7 @@ I build cloud platforms that hold up under pressure — and I coach technical pe
 
 ### Microsoft  
 
-<img src="./img/MCT-Badges_MCT-Badge---Certified-Trainer---Logo.png" alt="Microsoft Certified Trainer badge" width="130" height="130"> <img src="./img/az-solutionsarchitect.png" alt="Azure Solutions Architect" width="100" height="100"> <img src="./img/sc100.png" alt="Microsoft Cybersecurity Architect Expert SC-100" width="100" height="100"> <img src="./img/az-admin.png" alt="Azure Administrator" width="100" height="100"> <img src="./img/az-securityengineer.png" alt="Azure Security Engineer" width="100" height="100"> <img src="./img/az-fundamentals.png" alt="Azure Fundamentals" width="100" height="100"> <img src="./img/security-compliance-and-identity-fundamentals-600x600.png" alt="Security Compliance and Identity Fundamentals" width="100" height="100"> <img src="./img/ms-enterpriseadmin.png" alt="Microsoft 365 Enterprise Administrator" width="100" height="100"> <img src="./img/ms-TeamsAdministrator.png" alt="Microsoft Teams Administrator" width="100" height="100"> <img src="./img/ms-fundamentals.png" alt="Microsoft 365 Fundamentals" width="100" height="100">
+<img src="./img/mct-alumni.png" alt="Microsoft Certified Trainer (MCT) Alumni" width="100" height="100"> <img src="./img/az-solutionsarchitect.png" alt="Azure Solutions Architect" width="100" height="100"> <img src="./img/sc100.png" alt="Microsoft Cybersecurity Architect Expert SC-100" width="100" height="100"> <img src="./img/az-admin.png" alt="Azure Administrator" width="100" height="100"> <img src="./img/az-securityengineer.png" alt="Azure Security Engineer" width="100" height="100"> <img src="./img/az-fundamentals.png" alt="Azure Fundamentals" width="100" height="100"> <img src="./img/security-compliance-and-identity-fundamentals-600x600.png" alt="Security Compliance and Identity Fundamentals" width="100" height="100"> <img src="./img/ms-enterpriseadmin.png" alt="Microsoft 365 Enterprise Administrator" width="100" height="100"> <img src="./img/ms-TeamsAdministrator.png" alt="Microsoft Teams Administrator" width="100" height="100"> <img src="./img/ms-fundamentals.png" alt="Microsoft 365 Fundamentals" width="100" height="100">
 
 ### Infrastructure & IT Foundations
 
